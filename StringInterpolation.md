@@ -2,5 +2,5 @@ The string interpolation example is an example on how to combine a 'template str
 
 
 `var name:String = "John Doe";`
-var score:Int = 42;
-var output:String = 'Well done $name! You scored $score points';
+`var score:Int = 42;`
+`var output:String = 'Well done $name! You scored $score points';`
