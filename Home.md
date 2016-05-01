@@ -20,4 +20,4 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * URLLoader
 
 ## Addons (Haxelib additions)
-* Actuate
+* [[Actuate|Actuate]]
