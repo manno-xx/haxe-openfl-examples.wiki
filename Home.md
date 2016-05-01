@@ -2,13 +2,14 @@
 
 This is a bucket of examples in Haxe and OpenFL. Level ranges from very basic to ...(?)
 Examples are not structured to go from novice to expert or anything. Just a bucket of examples.
-Below is a quick overview in categories. Some link to an explanation on the subject at hand.
+Below is a quick overview in categories. Some link to an explanation on the subject at hand. Some examples appear in multiple categories.
 
 ## general programming
 * [[generate a map with Cellular Automata|CellularAutomataMap]]
 * Singleton
 * StaticVariables
 * TimeBasedAnimation
+* UIProgressBar
 
 ## Haxe specific features
 * [[Combine strings and variables into one string|StringInterpolation]]
@@ -17,6 +18,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * FontDisplay
 * KeyboardEvent_01
 * [[Move an on screen element to front|MoveToFront]]
+* UIProgressBar
 * URLLoader
 
 ## Addons (Haxelib additions)
