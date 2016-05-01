@@ -1,8 +1,23 @@
 # Welcome to the haxe-openfl-examples wiki!
 
-This is a bucket of examples in Haxe and OpenFL. Level ranges from very basic to ...
-There is no roadmap (yet), just the occasional addition of a new example.
-## Some more explanation on a few of the examples
+This is a bucket of examples in Haxe and OpenFL. Level ranges from very basic to ...(?)
+Examples are not structured to go from novice to expert or anything. Just a bucket of examples.
+Below is a quick overview in categories. Some link to an explanation on the subject at hand.
+
+## general programming
 * [[generate a map with Cellular Automata|CellularAutomataMap]]
-* [[Move an on screen element to front|MoveToFront]]
+* Singleton
+* StaticVariables
+* TimeBasedAnimation
+
+## Haxe specific features
 * [[Combine strings and variables into one string|StringInterpolation]]
+
+## OpenFL specific
+* FontDisplay
+* KeyboardEvent_01
+* [[Move an on screen element to front|MoveToFront]]
+* URLLoader
+
+## Addons (Haxelib additions)
+* Actuate
