@@ -15,6 +15,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * [[Combine strings and variables into one string|StringInterpolation]]
 
 ## OpenFL specific
+* CollisionDetectionAABB
 * FontDisplay
 * KeyboardEvent_01
 * [[Move an on screen element to front|MoveToFront]]
