@@ -19,6 +19,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * FontDisplay
 * KeyboardEvent_01
 * [[Move an on screen element to front|MoveToFront]]
+* PlaySound
 * UIProgressBar
 * URLLoader
 
