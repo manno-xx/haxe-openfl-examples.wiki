@@ -22,7 +22,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * [[PlaySound: Basic playing sounds demo|PlaySound]]
 * [[Divvy up an application in the classes that represent its screens|ScreenSwitcher]]
 * UIProgressBar
-* URLLoader
+* [[URLLoader: loading external data over the internet|URLLoader]]
 
 ## Addons (Haxelib additions)
 * [[Actuate|Actuate]]
