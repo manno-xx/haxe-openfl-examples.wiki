@@ -18,8 +18,8 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * CollisionDetectionAABB
 * FontDisplay
 * KeyboardEvent_01
-* [[Move an on screen element to front|MoveToFront]]
-* PlaySound
+* [[MoveToFront: Move an on screen element to front|MoveToFront]]
+* [[PlaySound: Basic playing sounds demo|PlaySound]]
 * [[Divvy up an application in the classes that represent its screens|ScreenSwitcher]]
 * UIProgressBar
 * URLLoader
