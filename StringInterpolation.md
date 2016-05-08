@@ -2,16 +2,16 @@ The string interpolation example is an example on how to combine a 'template str
 
 With string interpolation:  
 ```haxe
-`var name:String = "Arthur";`   
-`var score:Int = 42;`   
-`var output:String = 'Well done $name! You scored $score points';`   
-`trace( output ); // traces: Well done Arthur! You scored 42 points`  
+var name:String = "Arthur";
+var score:Int = 42;
+var output:String = 'Well done $name! You scored $score points';
+trace( output ); // traces: Well done Arthur! You scored 42 points
 ```
 
 Without string interpolation:  
 ```haxe
-`var name:String = "Arthur";`   
-`var score:Int = 42;`   
-`var output:String = 'Well done " + name + "! You scored " + score + " points';`   
-`trace( output ); // traces: Well done Arthur! You scored 42 points`  
+var name:String = "Arthur";
+var score:Int = 42;
+var output:String = 'Well done " + name + "! You scored " + score + " points';
+trace( output ); // traces: Well done Arthur! You scored 42 points
 ```
