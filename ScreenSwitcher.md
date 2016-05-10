@@ -5,4 +5,4 @@ The static instance variable is actually a property with it's elaborate access m
 
 The image below is the class diagram of the project.
 
-![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/screenswitcher_screenswitcher.png)
+![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher_ScreenSwitcher.png)
