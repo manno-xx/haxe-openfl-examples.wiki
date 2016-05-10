@@ -6,7 +6,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 
 ## General programming
 * [[generate a map with Cellular Automata|CellularAutomataMap]]
-* Singleton
+* [[Singleton||Singleton]]
 * StaticVariables
 * TimeBasedAnimation
 * UIProgressBar
@@ -20,7 +20,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * KeyboardEvent_01
 * [[MoveToFront: Move an on screen element to front|MoveToFront]]
 * [[PlaySound: Basic playing sounds demo|PlaySound]]
-* [[Divvy up an application in the classes that represent its screens|ScreenSwitcher]]
+* [[ScreenSwitcher (Divvy up an application in the classes that represent its screens)|ScreenSwitcher]]
 * UIProgressBar
 * [[URLLoader: loading external data over the internet|URLLoader]]
 
