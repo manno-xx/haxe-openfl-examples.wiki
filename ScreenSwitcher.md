@@ -2,7 +2,7 @@ This project is a demonstration of a basic setup for switching screens in an app
 
 The Main class has an implementation of the [Singleton pattern](https://github.com/manno-xx/haxe-openfl-examples/wiki/Singleton).
  
-The static instance variable of the Main class is actually a property with it's elaborate access modifier possibilities. See [Haxe properties](http://haxe.org/manual/class-field-property.html) for more explanation.
+The static instance variable of the Main class is actually a property to allow for more elaborate access modifier possibilities. See [Haxe properties](http://haxe.org/manual/class-field-property.html) for more explanation.
 
 The image below is the class diagram of the project.
 
