@@ -7,6 +7,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 ## General programming
 * [[generate a map with Cellular Automata|CellularAutomataMap]]
 * [[Singleton|Singleton]]
+* [[State Machine|State-Machine]]
 * StaticVariables
 * TimeBasedAnimation
 * UIProgressBar
