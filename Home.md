@@ -3,6 +3,7 @@
 This is a bucket of examples in Haxe and OpenFL. Level ranges from very basic to ...(?)
 Examples are not structured to go from novice to expert or anything. Just a bucket of examples.
 Below is a quick overview in categories. Some link to an explanation on the subject at hand. Some examples appear in multiple categories.
+(all diagrams are done with [Lucidchart](https://www.lucidchart.com/))
 
 ## General programming
 * [[generate a map with Cellular Automata|CellularAutomataMap]]
