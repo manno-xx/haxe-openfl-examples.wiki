@@ -14,7 +14,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * UIProgressBar
 
 ## Haxe specific features
-* [[Combine strings and variables into one string|StringInterpolation]]
+* [[String interpolation. Combine strings and variables into one string|StringInterpolation]]
 
 ## OpenFL specific
 * CollisionDetectionAABB
