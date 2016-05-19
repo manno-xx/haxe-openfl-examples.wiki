@@ -12,7 +12,7 @@ Or to construct an SQL query (for SQLite perhaps?)
 var name:String = "Arthur";
 var score:Int = 42;
 var sqlQuery:String = 'INSERT INTO scores( name, score ) VALUES ( "$name", $score)';
-trace( sqlQuery ); // traces: INSERT INTO scores( name, score ) VALUES ( 'Arthur', 42)
+trace( sqlQuery ); // traces: INSERT INTO scores( name, score ) VALUES ( "Arthur", 42)
 ```
 
 
