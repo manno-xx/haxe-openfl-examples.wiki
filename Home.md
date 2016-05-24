@@ -23,6 +23,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 * [[MoveToFront: Move an on screen element to front|MoveToFront]]
 * [[PlaySound: Basic playing sounds demo|PlaySound]]
 * [[ScreenSwitcher (Divvy up an application in the classes that represent its screens)|ScreenSwitcher]]
+* SpriteAnimation
 * UIProgressBar
 * [[URLLoader: loading external data over the internet|URLLoader]]
 
