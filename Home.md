@@ -18,6 +18,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 
 ## OpenFL specific
 * CollisionDetectionAABB
+* EditableTextOpenFL
 * FontDisplay
 * KeyboardEvent_01
 * [[MoveToFront: Move an on screen element to front|MoveToFront]]
