@@ -6,6 +6,7 @@ Below is a quick overview in categories. Some link to an explanation on the subj
 (all diagrams are done with [Lucidchart](https://www.lucidchart.com/))
 
 ## General programming
+* ArrayExampleOne
 * [[generate a map with Cellular Automata|CellularAutomataMap]]
 * [[Singleton|Singleton]]
 * [[State Machine|State-Machine]]
