@@ -6,15 +6,7 @@ In this example the variable called instance is only readable through the functi
 
 ```haxe
 // in the singleton class:
-public static var instance(get, null):SingletonDemo;
-
-static function get_instance():SingletonDemo
-{
-	if( instance == null )
-		instance = new SingletonDemo();
-
-	return instance;
-}
+public static var instance(default, null):SingletonDemo = new SingletonDemo();
 
 // how to get access to the instance variable from outside the class:
 SingletonDemo.instance
