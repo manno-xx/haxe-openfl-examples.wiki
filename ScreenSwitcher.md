@@ -1,9 +1,30 @@
 This project is a demonstration of a basic setup for switching screens in an application (Menu, Game, Credits, etc). Kinda like the FlxState in HaxeFlixel.
 
-The Main class has an implementation of the [Singleton pattern](https://github.com/manno-xx/haxe-openfl-examples/wiki/Singleton).
+The Main class is an implementation of the [Singleton pattern](https://github.com/manno-xx/haxe-openfl-examples/wiki/Singleton).
  
-The static instance variable of the Main class is actually a property to allow for more elaborate access modifier possibilities. See [Haxe properties](http://haxe.org/manual/class-field-property.html) for more explanation.
+The static instance variable of the Main class is actually a property (you can tell by the '(get, null)' right after the variable name) to allow for more elaborate access modifier possibilities. See [Haxe properties](http://haxe.org/manual/class-field-property.html) for more explanation.
 
+There is also use of an so called enum, see ScreenType.hx. This enum is used to define the types of screen in this application:
+```Haxe
+enum ScreenType
+{
+    Menu;
+    Game;
+}
+```
+
+This is used to define which screen to load next:
+```Haxe
+loadScreen( ScreenType.Menu )
+```
+The advantage of this using strings to define a name of a screen is that HaxeDevelop can show autocompletion for enums thus preventing typos. So no more possible typos like:
+```Haxe
+loadScreen( "mnu" )
+```
 The image below is the class diagram of the project.
 
 ![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher_ScreenSwitcher.png)
+
+The following image is a so called sequence diagram. Sequence diagrams display the communication between classes in an application, usually for a specific part of the application.
+
+![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher-Sequence.png)
