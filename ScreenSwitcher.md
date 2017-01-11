@@ -25,6 +25,6 @@ The image below is the class diagram of the project.
 
 ![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher_class_diagram.png)
 
-The following image is a so called sequence diagram. Sequence diagrams display the communication between classes in an application, usually for a specific part of the application.
+The following image is a so called sequence diagram. Sequence diagrams display the communication between classes in an application, usually for a specific part of the application. This sequence diagram explains how the classes in the application communicate. This sequence diagram also contains a reference to a Credits screen which the demo application does not contain.
 
 ![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher-Sequence.png)
