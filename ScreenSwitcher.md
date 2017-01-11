@@ -23,7 +23,7 @@ loadScreen( "mnu" )
 ```
 The image below is the class diagram of the project.
 
-![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher_ScreenSwitcher.png)
+![screenswitcher class diagram](http://manno.home.xs4all.nl/hanzehaxe/screenswitcher/ScreenSwitcher_class_diagram.png)
 
 The following image is a so called sequence diagram. Sequence diagrams display the communication between classes in an application, usually for a specific part of the application.
 
