@@ -1,10 +1,19 @@
 This project is a demonstration of a basic setup for switching screens in an application (Menu, Game, Credits, etc). Kinda like the FlxState in HaxeFlixel.
 
+It combines various programming features:
+
+## Singleton Design Pattern
 The Main class is an implementation of the [Singleton pattern](https://github.com/manno-xx/haxe-openfl-examples/wiki/Singleton).
  
+## Properties
 The static instance variable of the Main class is actually a property (you can tell by the '(get, null)' right after the variable name) to allow for more elaborate access modifier possibilities. See [Haxe properties](http://haxe.org/manual/class-field-property.html) for more explanation.
 
+```Haxe
+public static var instance(get, null):Main;
+```
+## Enumerators (enum)
 There is also use of an so called enum, see ScreenType.hx. This enum is used to define the types of screen in this application:
+
 ```Haxe
 enum ScreenType
 {
